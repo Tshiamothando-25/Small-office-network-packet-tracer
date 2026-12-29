@@ -28,7 +28,26 @@ A complete small office LAN designed and configured in Cisco Packet Tracer.
 - HTTP: Web server on File-Server, accessed via http://192.168.1.10
 - Wi-Fi: SSID OfficeWiFi, WPA2-PSK
 
-## Testing:
+## Testing;
+
+### DHCP Addressing
+![DHCP](dhcp-addressing.png)
+
+### Ping Test
+![Ping Test](ping-tests.png)(ping-tests2.png)
+
+
+### Web Server
+![Web Server](Web-Server.png)
+
+### Wi-Fi + DHCP
+![WiFi](WiFi-dhcp.png)
+
+### DNS Config
+![DNS Config](dns-config.png)
+
+### DNS Issue / Troubleshooting
+![DNS Issue](dns-issue-troubleshooting.png)
 
 - Ping Gateway 192.168.1.1 - Successful
 - Ping Switch 192.168.1.2 - Successful
@@ -37,12 +56,12 @@ A complete small office LAN designed and configured in Cisco Packet Tracer.
 - Web access via IP - Successful
 - Wireless laptop DHCP + ping - Successful
 
-### Encountered Issue / Troubleshooting:
+## Encountered issue / Troubleshooting:
 DNS record was configured and PCs received correct DNS via DHCP.
 Ping by IP worked, ping by name intermittently failed in Packet Tracer.
 I accessed services via IP and then Documented the issue as a simulator limitation.
 Also encountered DHCP pool save issue and browser cache issue, resolved by
-re-saving pool, renewing DHCP and power cycling PC.
+renewing DHCP and power-cycling PC.
 
 ## Future Improvements:
 - VLANs for Finance / Management
