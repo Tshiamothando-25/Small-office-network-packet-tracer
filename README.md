@@ -28,14 +28,15 @@ A complete small office LAN designed and configured in Cisco Packet Tracer.
 - HTTP: Web server on File-Server, accessed via http://192.168.1.10
 - Wi-Fi: SSID OfficeWiFi, WPA2-PSK
 
-## Testing;
+## Testing:
 
 ### DHCP Addressing
 ![DHCP](dhcp-addressing.png)
 
 ### Ping Test
 ![Ping Test](ping-tests.png)
-![Ping Test](ping-tests2.png)
+
+![Ping Test2](ping-tests2.png)
 
 
 ### Web Server
