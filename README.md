@@ -34,7 +34,8 @@ A complete small office LAN designed and configured in Cisco Packet Tracer.
 ![DHCP](dhcp-addressing.png)
 
 ### Ping Test
-![Ping Test](ping-tests.png)(ping-tests2.png)
+![Ping Test](ping-tests.png)
+![Ping Test](ping-tests2.png)
 
 
 ### Web Server
